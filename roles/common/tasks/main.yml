@@ -24,7 +24,7 @@
 
 - name: Install PsySH
   run_once: true
-  get_url: url=http://psysh.org/psysh dest=/usr/local/bin/psysh mode=0755
+  get_url: url=https://psysh.org/psysh dest=/usr/local/bin/psysh mode=0755
 
 - name: Install Boris
   run_once: true
